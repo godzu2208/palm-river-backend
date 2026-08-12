@@ -1,0 +1,14 @@
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+server/.env
+server/.env.local
+
+
+node_modules
+.env
+.env.local
+*.log
+# Thêm các dòng này vào cuối .gitignore hiện có (KHÔNG xoá các dòng cũ)
